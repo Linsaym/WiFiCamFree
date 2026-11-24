@@ -1,0 +1,7 @@
+<resources>
+    <string name="jpeg_quality">Качество JPEG · %1$d%%</string>
+    <string name="broadcast_channel">Трансляция камеры</string>
+    <string name="broadcast_notification_title">WiFiCam транслирует видео</string>
+    <string name="broadcast_notification_text">Камера работает и при выключенном экране</string>
+    <string name="broadcast_stop">Остановить</string>
+</resources>
