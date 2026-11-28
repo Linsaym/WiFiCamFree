@@ -1,5 +1,7 @@
 # WiFiCam Free
 
+<img src="docs/WiFiCam-logo.png" width="120" alt="WiFiCam Free logo">
+
 WiFiCam Free turns an Android phone into a free wireless webcam for a Windows PC. Preview the camera over your local network or use it in OBS Studio for streaming and video calls. The app interface is in Russian.
 
 [Инструкция на русском](README.md) · [Latest release](https://github.com/Linsaym/WiFiCamFree/releases/latest)
@@ -7,7 +9,7 @@ WiFiCam Free turns an Android phone into a free wireless webcam for a Windows PC
 | Device | Download | Requirements |
 | --- | --- | --- |
 | Phone | [Android APK](https://github.com/Linsaym/WiFiCamFree/releases/latest/download/WiFiCam-android.apk) | Android 8.0 or later |
-| PC | [Windows x64 ZIP](https://github.com/Linsaym/WiFiCamFree/releases/latest/download/WiFiCam-windows-x64.zip) | Windows x64, tested on Windows 11. The .NET runtime is bundled |
+| PC | [Windows x64 installer](https://github.com/Linsaym/WiFiCamFree/releases/latest/download/WiFiCam-windows-x64-setup.exe) · [Portable ZIP](https://github.com/Linsaym/WiFiCamFree/releases/latest/download/WiFiCam-windows-x64.zip) | Windows x64, tested on Windows 11. The .NET runtime is bundled |
 
 > [!IMPORTANT]
 > After installing and opening WiFiCam for the first time, **restart both your Android phone and your Windows PC**. Open WiFiCam again on both devices after the restart.
@@ -15,7 +17,7 @@ WiFiCam Free turns an Android phone into a free wireless webcam for a Windows PC
 ## Get the camera feed on Windows
 
 1. Install the APK and open WiFiCam on the phone. If Android prompts you to allow installation from the app that opened the APK, grant that permission.
-2. Extract the entire ZIP into a folder and run `WiFiCam.exe` from that folder.
+2. Run the installer and open **WiFiCam Free** from the Start menu. If you downloaded the ZIP, extract it and run `WiFiCam.exe`.
 3. Restart both devices, then open WiFiCam on each. Connect them to the same trusted local network. The PC can use Ethernet.
 4. On the phone, tap **Начать трансляцию** (Start streaming) and grant camera access when prompted. If the PC cannot find the phone automatically, enter the IPv4 address shown on the phone and click **Подключиться по IP** (Connect by IP).
 

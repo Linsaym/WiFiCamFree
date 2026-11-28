@@ -1,18 +1,8 @@
 <Window x:Class="WiFiCam.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="WiFiCam" Width="1024" Height="670" MinWidth="800" MinHeight="560"
+        Title="WiFiCam" Icon="WiFiCam.ico" Width="1024" Height="670" MinWidth="800" MinHeight="560"
         WindowStartupLocation="CenterScreen" Background="#101319" Foreground="#F1F5FA"
         FontFamily="Segoe UI" UseLayoutRounding="True" TextOptions.TextFormattingMode="Display">
-    <Window.Icon>
-        <DrawingImage>
-            <DrawingImage.Drawing>
-                <DrawingGroup>
-                    <GeometryDrawing Brush="#82E6C2" Geometry="M5,0 H27 Q32,0 32,5 V27 Q32,32 27,32 H5 Q0,32 0,27 V5 Q0,0 5,0 Z"/>
-                    <GeometryDrawing Brush="#101319" Geometry="M8,10 H19 Q21,10 21,12 V13 L26,10 V22 L21,19 V20 Q21,22 19,22 H8 Q6,22 6,20 V12 Q6,10 8,10 Z"/>
-                </DrawingGroup>
-            </DrawingImage.Drawing>
-        </DrawingImage>
-    </Window.Icon>
     <Window.Resources>
         <SolidColorBrush x:Key="Panel" Color="#191E27"/>
         <SolidColorBrush x:Key="Stroke" Color="#2B3442"/>
@@ -57,10 +47,7 @@
 
         <Grid Grid.ColumnSpan="2" Margin="0,0,0,19">
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                <Border Width="40" Height="40" Background="{StaticResource Accent}" CornerRadius="10">
-                    <Path Fill="#101319" HorizontalAlignment="Center" VerticalAlignment="Center"
-                          Data="M0,3 Q0,0 3,0 H15 Q18,0 18,3 V5 L24,1 V15 L18,11 V13 Q18,16 15,16 H3 Q0,16 0,13 Z"/>
-                </Border>
+                <Image Source="WiFiCam-logo.png" Width="40" Height="40"/>
                 <TextBlock Text="WiFiCam" FontSize="29" FontWeight="Bold" Margin="12,0,0,1" VerticalAlignment="Center"/>
             </StackPanel>
             <Border HorizontalAlignment="Right" Background="{StaticResource Panel}" CornerRadius="14" Padding="12,7"

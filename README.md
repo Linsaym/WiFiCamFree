@@ -1,5 +1,7 @@
 # WiFiCam Free
 
+<img src="docs/WiFiCam-logo.png" width="120" alt="Логотип WiFiCam Free">
+
 WiFiCam Free превращает Android-телефон в бесплатную беспроводную веб-камеру для ПК с Windows. Смотрите видео на ПК по локальной сети или добавьте его в OBS Studio для стримов и видеозвонков.
 
 [English guide](README.en.md) · [Последний релиз](https://github.com/Linsaym/WiFiCamFree/releases/latest)
@@ -9,7 +11,7 @@ WiFiCam Free превращает Android-телефон в бесплатную
 | Устройство | Файл | Требования |
 | --- | --- | --- |
 | Телефон | [Скачать APK для Android](https://github.com/Linsaym/WiFiCamFree/releases/latest/download/WiFiCam-android.apk) | Android 8.0 или новее |
-| Компьютер | [Скачать ZIP для Windows](https://github.com/Linsaym/WiFiCamFree/releases/latest/download/WiFiCam-windows-x64.zip) | Windows x64. Проверено на Windows 11. .NET уже в архиве |
+| Компьютер | [Скачать установщик для Windows](https://github.com/Linsaym/WiFiCamFree/releases/latest/download/WiFiCam-windows-x64-setup.exe) · [Портативный ZIP](https://github.com/Linsaym/WiFiCamFree/releases/latest/download/WiFiCam-windows-x64.zip) | Windows x64. Проверено на Windows 11. .NET входит в комплект |
 
 > [!IMPORTANT]
 > После установки и первого запуска WiFiCam **перезагрузите оба устройства — Android-телефон и ПК с Windows**. После перезагрузки откройте WiFiCam снова на обоих устройствах.
@@ -17,7 +19,7 @@ WiFiCam Free превращает Android-телефон в бесплатную
 ## Первый запуск
 
 1. **Телефон.** Откройте скачанный APK и установите WiFiCam. Если Android запросит разрешение на установку из этого источника, дайте его приложению, через которое открыли APK. Запустите WiFiCam.
-2. **ПК.** Распакуйте ZIP целиком в отдельную папку и запустите `WiFiCam.exe` из неё.
+2. **ПК.** Запустите установщик и откройте **WiFiCam Free** из меню «Пуск». Если скачали ZIP, распакуйте его целиком и запустите `WiFiCam.exe`.
 3. **Перезагрузите телефон и ПК.** Снова откройте WiFiCam на обоих устройствах. Подключите их к одной доверенной локальной сети. ПК можно подключить к роутеру кабелем.
 4. **Включите камеру.** На телефоне нажмите **Начать трансляцию** и разрешите доступ к камере, если Android спросит. Видео появится в окне на ПК. Если автопоиск не сработал, введите в WiFiCam на ПК IPv4-адрес с экрана телефона и нажмите **Подключиться по IP**.
 
@@ -58,3 +60,5 @@ WiFiCam Free превращает Android-телефон в бесплатную
 ```
 
 Скрипт запускает Android lint и складывает отладочный APK и самодостаточную сборку Windows x64 в `artifacts/`. Для сборки неподписанного релизного APK выполните `.\gradlew.bat :app:assembleRelease` из папки `android/`.
+
+Чтобы собрать установщик Windows, добавьте `makensis.exe` из NSIS 3 в `PATH` и запустите `./scripts/build.ps1 -WindowsOnly -Installer`.

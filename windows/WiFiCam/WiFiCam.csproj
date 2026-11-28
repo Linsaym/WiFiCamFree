@@ -6,9 +6,12 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>WiFiCam</AssemblyName>
-    <Version>0.1.1</Version>
+    <Version>0.1.2</Version>
+    <ApplicationIcon>WiFiCam.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
+    <Resource Include="WiFiCam.ico" />
+    <Resource Include="../../docs/WiFiCam-logo.png" Link="WiFiCam-logo.png" />
     <ProjectReference Include="../WiFiCam.Core/WiFiCam.Core.csproj" />
   </ItemGroup>
 </Project>
